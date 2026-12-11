@@ -349,7 +349,7 @@
       <img src="foto-ritratto.jpg" alt="Giulio Alfarano, consulente finanziario" loading="lazy">
       <figcaption><span class="ga">GA</span> Consulente finanziario · OCF n. 640312</figcaption>
     </figure>
-    <p class="bio reveal">Sono Giulio, laureato in Economia aziendale. Ogni giorno lavoro con persone che hanno risparmi da far crescere e <em>troppe voci</em> che gli dicono cosa farne. Il mio lavoro è fare silenzio e costruire un piano.</p>
+    <p class="bio reveal">Sono Giulio, laureato in Economia aziendale. Lavoro con chi sta muovendo i primi passi, magari ancora senza uno stipendio, e con chi ha già risparmi da far crescere. Tutti hanno <em>troppe voci</em> che gli dicono cosa fare. Il mio lavoro è fare silenzio e costruire un piano.</p>
   </div>
 
   <span class="kicker">Tre cose in cui credo</span>
@@ -414,7 +414,7 @@
   <div>
     <span class="kicker">Cosa ottieni da una consulenza</span>
     <h2>Il conto, senza sorprese.</h2>
-    <p class="lead">Partiamo dai tuoi obiettivi: casa, figli, tranquillità, pensione. Il resto si costruisce da lì.</p>
+    <p class="lead">Partiamo dai tuoi obiettivi: il primo stipendio, la casa, i figli, la tranquillità, la pensione. Il resto si costruisce da lì.</p>
   </div>
   <div class="receipt reveal" role="img" aria-label="Scontrino: analisi della situazione, obiettivi chiari, piano su misura, protezione e previdenza inclusi; gergo tecnico, promesse di rendimento e fretta a zero">
     <div class="head"><b>CONSULENZA</b><br>Giulio Alfarano<br>Consulente finanziario · OCF</div>
@@ -517,6 +517,10 @@
     <details>
       <summary>Serve un capitale minimo?</summary>
       <p>No. Si può partire anche da zero o da piccoli importi mensili. Anzi, spesso il momento migliore per impostare un metodo è proprio quando i risparmi sono ancora pochi.</p>
+    </details>
+    <details>
+      <summary>Sono giovane e non lavoro ancora: ha senso scriverti?</summary>
+      <p>Sì, anzi è il momento migliore. Studenti, ragazzi in cerca di lavoro o appena assunti: capire come funzionano risparmio, primo stipendio, conto, inflazione e investimenti prima di avere grandi cifre è il vantaggio più grande che puoi darti. Ne parliamo senza impegno e con parole semplici.</p>
     </details>
     <details>
       <summary>Come ci incontriamo?</summary>
@@ -705,11 +709,13 @@
   // Test di orientamento: ogni domanda serve a capire chi è il potenziale cliente
   var questions = [
     { k: "Fase di vita", q: "In che momento della vita ti trovi?", a: [
+      ["Studio o sto cercando lavoro", "studente"],
       ["Ho iniziato a lavorare da poco", "giovane"],
       ["Ho una famiglia o grandi progetti in arrivo", "famiglia"],
       ["Ho già messo da parte un capitale importante", "capitale"],
       ["Inizio a pensare alla pensione o ai miei figli", "futuro"] ] },
     { k: "Obiettivo", q: "Se potessi sistemare una cosa sola, quale sarebbe?", a: [
+      ["Capire come funzionano i soldi prima di averne tanti", "A"],
       ["Iniziare a risparmiare con un metodo", "C"],
       ["Far lavorare i soldi fermi sul conto", "L"],
       ["Proteggere me, la mia famiglia e quello che ho", "K"],
@@ -722,10 +728,12 @@
     { k: "Cosa frena", q: "Cosa ti ha frenato finora?", a: [
       ["La paura di perdere soldi", "paura"],
       ["Non ho tempo per occuparmene", "tempo"],
+      ["Penso di avere troppo pochi soldi per iniziare", "pochi"],
       ["Non so di chi fidarmi", "fiducia"],
       ["Non so proprio da dove iniziare", "inizio"] ] }
   ];
   var profiles = {
+    A: { name: "L'Apripista", text: "Stai facendo la cosa più intelligente: imparare le regole del gioco prima di entrare in campo. Chi capisce i soldi da giovane parte con un vantaggio enorme, anche senza uno stipendio o con cifre piccolissime." },
     C: { name: "Il Costruttore", text: "Hai capito che il risparmio non arriva per caso: va costruito. Ti serve un metodo semplice, sostenibile e su misura per le tue entrate. È il punto di partenza più sottovalutato e più potente." },
     L: { name: "Il Risvegliatore", text: "Hai risparmi che dormono sul conto e senti che potrebbero fare di più. Prima di muoverli servono obiettivi chiari e il giusto equilibrio tra rischio e tranquillità." },
     K: { name: "Il Custode", text: "Per te la priorità è che quello che hai costruito resti al sicuro, insieme alle persone a cui tieni. Protezione e pianificazione vengono prima di tutto il resto." },
@@ -734,6 +742,7 @@
   var brakeText = {
     paura: "La paura di perdere soldi è normale: si gestisce capendo prima cosa si fa, non evitando di farlo.",
     tempo: "Il tempo che non hai è proprio il motivo per avere qualcuno che se ne occupa insieme a te.",
+    pochi: "Non esiste una cifra minima per iniziare: conta l'abitudine, non l'importo. Anche pochi euro al mese, con il tempo dalla tua parte, fanno la differenza.",
     fiducia: "La fiducia non si chiede, si costruisce: partiamo da una conversazione, senza impegno di decidere nulla.",
     inizio: "Non sapere da dove iniziare è il punto migliore da cui iniziare: lo facciamo insieme, un passo alla volta."
   };
