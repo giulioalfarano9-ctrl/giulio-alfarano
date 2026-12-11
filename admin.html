@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gestione recensioni</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#14523F">
+<style>
+  body { margin: 0; background: #F6F4EF; color: #1A1D1B; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 1.55; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 32px 18px 80px; }
+  h1 { color: #14523F; font-size: 28px; margin: 0 0 6px; }
+  .sub { color: #4E5550; margin: 0 0 24px; }
+  .box { background: #fff; border-radius: 16px; padding: 18px; margin-bottom: 18px; box-shadow: 0 8px 24px rgba(20,82,63,.08); }
+  label { display: block; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: #14523F; font-weight: 700; margin-bottom: 8px; }
+  input { width: 100%; box-sizing: border-box; font-size: 16px; padding: 12px 14px; border: 1.5px solid rgba(20,82,63,.25); border-radius: 10px; }
+  button { font: inherit; font-weight: 700; border: none; border-radius: 10px; padding: 10px 16px; cursor: pointer; }
+  .primary { background: #14523F; color: #F6F4EF; margin-top: 12px; }
+  .del { background: #fff; color: #9b2c2c; border: 1.5px solid #e3c4c4; }
+  .del.confirm { background: #9b2c2c; color: #fff; }
+  .rev { display: flex; gap: 14px; justify-content: space-between; align-items: flex-start; }
+  .stars { color: #14523F; letter-spacing: 2px; }
+  .meta { font-size: 13px; color: #8B918D; margin-top: 6px; }
+  .msg { min-height: 22px; font-size: 14px; color: #9b2c2c; }
+  .empty { color: #8B918D; text-align: center; padding: 30px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Gestione recensioni</h1>
+  <p class="sub">Qui vedi tutte le recensioni pubblicate sul sito e puoi cancellare quelle che non vuoi tenere.</p>
+
+  <div class="box">
+    <label for="pw">Password di amministrazione</label>
+    <input type="password" id="pw" autocomplete="current-password">
+    <button class="primary" id="save">Usa questa password</button>
+    <p class="msg" id="msg"></p>
+  </div>
+
+  <div id="list"><p class="empty">Caricamento…</p></div>
+</div>
+
+<script>
+  var pwInput = document.getElementById("pw"), msg = document.getElementById("msg"), listEl = document.getElementById("list");
+  var pw = "";
+  try { pw = sessionStorage.getItem("galf-admin") || ""; } catch (e) {}
+  pwInput.value = pw;
+  document.getElementById("save").addEventListener("click", function(){
+    pw = pwInput.value;
+    try { sessionStorage.setItem("galf-admin", pw); } catch (e) {}
+    msg.style.color = "#14523F"; msg.textContent = "Password impostata per questa sessione.";
+  });
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+  function load(){
+    fetch("/api/reviews").then(function(r){ return r.json(); }).then(function(d){
+      var rs = d.reviews || [];
+      if (d.error) { listEl.innerHTML = '<p class="empty">' + esc(d.error) + '</p>'; return; }
+      if (!rs.length) { listEl.innerHTML = '<p class="empty">Nessuna recensione pubblicata.</p>'; return; }
+      listEl.innerHTML = rs.map(function(r){
+        return '<div class="box rev"><div><div class="stars">' + "★".repeat(r.stelle) + '</div><div>“' + esc(r.testo) + '”</div>' +
+          '<div class="meta">' + esc(r.firma) + ' · ' + new Date(r.ts).toLocaleString("it-IT") + '</div></div>' +
+          '<button class="del" data-id="' + esc(r.id) + '">Elimina</button></div>';
+      }).join("");
+      listEl.querySelectorAll(".del").forEach(function(b){
+        b.addEventListener("click", function(){
+          if (!b.classList.contains("confirm")) { b.classList.add("confirm"); b.textContent = "Conferma eliminazione"; return; }
+          if (!pw) { msg.style.color = "#9b2c2c"; msg.textContent = "Inserisci prima la password."; return; }
+          fetch("/api/reviews?id=" + encodeURIComponent(b.getAttribute("data-id")), { method: "DELETE", headers: { "x-admin-key": pw } })
+            .then(function(r){ return r.json().then(function(j){ return { ok: r.ok, j: j }; }); })
+            .then(function(x){
+              if (x.ok) { msg.style.color = "#14523F"; msg.textContent = "Recensione eliminata."; load(); }
+              else { msg.style.color = "#9b2c2c"; msg.textContent = x.j.error || "Errore."; b.classList.remove("confirm"); b.textContent = "Elimina"; }
+            });
+        });
+      });
+    }).catch(function(){ listEl.innerHTML = '<p class="empty">Impossibile caricare le recensioni.</p>'; });
+  }
+  load();
+</script>
+</body>
+</html>

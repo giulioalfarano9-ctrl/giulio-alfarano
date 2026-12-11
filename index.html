@@ -468,13 +468,13 @@
   <div class="pad max">
     <span class="kicker">Il muro delle firme</span>
     <h2 class="big-title">Cosa dice chi ci ha già lavorato.</h2>
-    <p class="sub">Recensioni vere, lasciate da clienti veri. Con nome e cognome o in forma anonima: decidono loro.</p>
+    <p class="sub">Recensioni lasciate direttamente dai clienti. Con il proprio nome o in forma anonima: decidono loro.</p>
 
     <div class="wall" id="wall"></div>
 
     <form class="review-form" id="reviewForm" novalidate>
       <h3>Lascia la tua firma</h3>
-      <p class="hint">Sei un mio cliente? Raccontami com'è stato lavorare insieme. Ogni recensione viene letta da me prima di essere pubblicata.</p>
+      <p class="hint">Sei un mio cliente? Racconta com'è stato lavorare insieme: la tua firma comparirà subito sul muro.</p>
 
       <span class="field-label">Il tuo voto</span>
       <div class="star-pick" id="starPick" role="radiogroup" aria-label="Voto da 1 a 5">
@@ -495,12 +495,10 @@
       </div>
       <input type="text" id="revName" maxlength="40" placeholder="Nome e iniziale del cognome, es. Marco R.">
 
+      <input type="text" name="website" id="revWebsite" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
       <div class="form-msg" id="formMsg" role="alert"></div>
-      <button type="submit" class="btn btn-green">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2z"/></svg>
-        Invia la recensione
-      </button>
-      <p class="form-note">L'invio avviene tramite WhatsApp. Se scegli "Anonimo", il tuo nome non comparirà mai sul sito. Per correttezza, non indicare rendimenti ottenuti o prodotti specifici: racconta l'esperienza, non i numeri. Inviando la recensione accetti l'<a href="privacy.html">informativa privacy</a>.</p>
+      <button type="submit" class="btn btn-green" id="revSubmit">Pubblica la recensione</button>
+      <p class="form-note">La recensione compare subito sul muro. Se scegli "Anonimo", il tuo nome non viene né pubblicato né salvato. Per correttezza, non indicare rendimenti ottenuti o prodotti specifici: racconta l'esperienza, non i numeri. Pubblicando la recensione accetti l'<a href="privacy.html">informativa privacy</a>.</p>
     </form>
   </div>
 </section>
@@ -591,9 +589,7 @@
   var INSTAGRAM_USER = "giulio_alfarano_cf";
   var PHOTO_URL = "foto.jpg";
 
-  // Recensioni APPROVATE da Giulio. Formato:
-  // { stelle: 5, testo: "...", firma: "Marco R." }   oppure firma: "Anonimo"
-  var REVIEWS = [];
+  // Le recensioni sono salvate online (vedi api/reviews.js) e si gestiscono da /admin.html
   // ==============
 
   function waLink(msg) { return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg); }
@@ -666,14 +662,23 @@
 
   // Muro delle recensioni
   var wall = document.getElementById("wall");
-  if (!REVIEWS.length) {
-    wall.style.display = "block";
-    wall.innerHTML = '<div class="empty-wall"><b>Il muro è ancora tutto da scrivere.</b><span>La prima firma potrebbe essere la tua.</span></div>';
-  } else {
-    wall.innerHTML = REVIEWS.map(function(r){
-      return '<div class="note-card reveal in"><div class="stars">' + "★★★★★".slice(0, r.stelle) + '<span style="opacity:.25">' + "★★★★★".slice(r.stelle) + '</span></div><p>“' + esc(r.testo) + '”</p><div class="sign">— ' + esc(r.firma || "Anonimo") + '</div></div>';
-    }).join("");
+  var reviews = [];
+  function noteHtml(r){
+    return '<div class="note-card"><div class="stars">' + "★★★★★".slice(0, r.stelle) + '<span style="opacity:.25">' + "★★★★★".slice(r.stelle) + '</span></div><p>“' + esc(r.testo) + '”</p><div class="sign">— ' + esc(r.firma || "Anonimo") + '</div></div>';
   }
+  function renderWall(){
+    if (!reviews.length) {
+      wall.style.display = "block";
+      wall.innerHTML = '<div class="empty-wall"><b>Il muro è ancora tutto da scrivere.</b><span>La prima firma potrebbe essere la tua.</span></div>';
+    } else {
+      wall.style.display = "";
+      wall.innerHTML = reviews.map(noteHtml).join("");
+    }
+  }
+  renderWall();
+  fetch("/api/reviews").then(function(r){ return r.json(); }).then(function(d){
+    if (d && d.reviews) { reviews = d.reviews; renderWall(); }
+  }).catch(function(){});
 
   // Modulo recensione
   var rating = 0, signMode = "name";
@@ -701,9 +706,23 @@
     if (text.length < 10) { msg.textContent = "Scrivi almeno una frase sulla tua esperienza."; return; }
     if (signMode === "name" && !name) { msg.textContent = "Inserisci il nome con cui firmarti, oppure scegli Anonimo."; return; }
     msg.textContent = "";
-    var firma = signMode === "anon" ? "Anonimo (non pubblicare il mio nome)" : name;
-    var wa = "RECENSIONE PER IL SITO\n\nVoto: " + "★".repeat(rating) + " (" + rating + "/5)\n\n\"" + text + "\"\n\nFirma: " + firma;
-    window.open(waLink(wa), "_blank", "noopener");
+    var btn = document.getElementById("revSubmit");
+    btn.disabled = true; btn.textContent = "Pubblicazione…";
+    fetch("/api/reviews", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ stelle: rating, testo: text, firma: name, anonimo: signMode === "anon", website: document.getElementById("revWebsite").value })
+    }).then(function(r){ return r.json().then(function(j){ return { ok: r.ok, j: j }; }); })
+      .then(function(x){
+        btn.disabled = false; btn.textContent = "Pubblica la recensione";
+        if (!x.ok) { msg.style.color = ""; msg.textContent = x.j.error || "Qualcosa non ha funzionato, riprova."; return; }
+        if (x.j.review) { reviews.unshift(x.j.review); renderWall(); }
+        document.getElementById("reviewForm").reset();
+        rating = 0; stars.forEach(function(s){ s.classList.remove("on"); });
+        msg.style.color = "var(--green)"; msg.textContent = "Grazie! La tua recensione è sul muro.";
+        wall.scrollIntoView({ behavior: "smooth", block: "start" });
+      })
+      .catch(function(){ btn.disabled = false; btn.textContent = "Pubblica la recensione"; msg.textContent = "Connessione non riuscita, riprova."; });
   });
 
   // Test di orientamento: ogni domanda serve a capire chi è il potenziale cliente
