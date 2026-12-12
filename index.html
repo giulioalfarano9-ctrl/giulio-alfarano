@@ -93,6 +93,7 @@
   .intro-foot { display: grid; gap: 18px; padding-bottom: 26px; padding-right: 28%; }
   .role-line { font-size: 16px; color: var(--ink-soft); max-width: 440px; }
   .role-line b { color: var(--green); }
+  .hero-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; }
   .scroll-hint { font-family: "JetBrains Mono", monospace; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: var(--green); text-decoration: none; font-weight: 700; }
 
   .marquee { background: var(--green); color: var(--cream); overflow: hidden; white-space: nowrap; padding: 16px 0; }
@@ -377,7 +378,13 @@
 
   <div class="intro-foot">
     <p class="role-line"><b>Consulente finanziario</b> iscritto all'albo OCF. Ti aiuto a capire cosa fare dei tuoi soldi, con un piano chiaro al posto dell'istinto.</p>
-    <a class="scroll-hint" href="#manifesto">Scorri ↓</a>
+    <div class="hero-cta">
+      <a class="btn btn-green js-book" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+        Prenota una chiamata · 20 min
+      </a>
+      <a class="scroll-hint" href="#manifesto">Scorri ↓</a>
+    </div>
   </div>
 </header>
 
@@ -512,6 +519,7 @@
     <li class="stop final"><span class="dot">5</span><div><b>Decidi tu</b><p>Accetti o rifiuti la proposta. In entrambi i casi esci con le idee più chiare di quando sei entrato.</p>
       <div class="choice"><span class="yes">✓ Accetto</span><span class="no">✕ Rifiuto</span></div></div></li>
   </ol>
+  <a class="btn btn-green js-book" href="#" target="_blank" rel="noopener" style="margin-top:6px">Inizia dalla tappa 1: prenota la chiamata</a>
 </section>
 
 <!-- CALCOLATORE INFLAZIONE -->
@@ -653,7 +661,7 @@
     </div>
   </div>
   <p class="flip-tip">Tocca il biglietto ↻</p>
-  <p class="plain-links">Oppure direttamente: <a class="js-wa" href="#" target="_blank" rel="noopener">WhatsApp</a> · <a class="js-ig" href="#" target="_blank" rel="noopener">Instagram</a></p>
+  <p class="plain-links">Oppure direttamente: <a class="js-book" href="#" target="_blank" rel="noopener">prenota una chiamata</a> · <a class="js-wa" href="#" target="_blank" rel="noopener">WhatsApp</a> · <a class="js-ig" href="#" target="_blank" rel="noopener">Instagram</a></p>
 </section>
 
 <footer class="pad max">
@@ -674,6 +682,7 @@
   var WHATSAPP_MSG = "Ciao Giulio, ti scrivo dal tuo sito: vorrei parlarti dei miei obiettivi finanziari.";
   var INSTAGRAM_USER = "giulio_alfarano_cf";
   var PHOTO_URL = "foto.jpg";
+  var BOOKING_URL = "https://calendar.google.com/calendar/appointments/schedules/AcZssZ2vIwpZ9X7minYI9l5ffzvhBTuE2VcOgZKCjko_W8JTjkvpWQqz4ZxImZrB7J-tRbfpLHo_ZKnd";
 
   // Le recensioni sono salvate online (vedi api/reviews.js) e si gestiscono da /admin.html
   // ==============
@@ -681,6 +690,7 @@
   function waLink(msg) { return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg); }
   document.querySelectorAll(".js-wa").forEach(function(a){ a.href = waLink(WHATSAPP_MSG); });
   document.querySelectorAll(".js-ig").forEach(function(a){ a.href = "https://ig.me/m/" + INSTAGRAM_USER; });
+  document.querySelectorAll(".js-book").forEach(function(a){ a.href = BOOKING_URL; });
   if (PHOTO_URL) document.getElementById("photo").innerHTML = '<img src="' + PHOTO_URL + '" alt="Giulio Alfarano">';
   document.getElementById("year").textContent = new Date().getFullYear();
   function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
