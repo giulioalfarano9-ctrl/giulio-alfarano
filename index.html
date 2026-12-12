@@ -129,6 +129,35 @@
   .lg-noise { background: #9AA39E; }
   .lg-plan { background: var(--green); }
   .noise-caption { font-size: 11px; color: var(--ink-faint); margin-top: 10px; }
+  /* Notizie del giorno */
+  .news-sec { padding-top: 10px; padding-bottom: 80px; }
+  .news-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 24px; }
+  .news-head h2 { font-weight: 900; font-size: clamp(32px, 6.5vw, 56px); line-height: 1.02; letter-spacing: -1.5px; color: var(--green); }
+  .news-arrows { display: none; gap: 8px; }
+  .news-arrows button { width: 46px; height: 46px; border-radius: 50%; border: 1.5px solid var(--green); background: none; color: var(--green); font-size: 20px; cursor: pointer; }
+  .news-arrows button:hover { background: var(--green); color: var(--cream); }
+  .news-track { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px max(22px, calc((100vw - 980px) / 2 + 40px)) 18px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .news-track::-webkit-scrollbar { display: none; }
+  .story { flex: 0 0 min(300px, 80vw); min-height: 420px; scroll-snap-align: center; border-radius: 18px; padding: 24px 22px; display: flex; flex-direction: column; background: var(--paper); color: var(--ink); box-shadow: 0 14px 34px rgba(20,82,63,.12); position: relative; }
+  .story.green { background: var(--green); color: var(--cream); }
+  .story .s-kick { font-family: "JetBrains Mono", monospace; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; font-weight: 700; color: var(--green); padding-bottom: 10px; border-bottom: 1px solid var(--line); margin-bottom: 16px; }
+  .story.green .s-kick { color: var(--cream); border-bottom-color: var(--line-light); }
+  .story h3 { font-weight: 900; font-size: 22px; line-height: 1.15; letter-spacing: -0.4px; margin-bottom: 12px; }
+  .story:not(.green) h3 { color: var(--green); }
+  .story p { font-size: 14.5px; line-height: 1.55; }
+  .story .s-why { margin-top: auto; padding-top: 14px; font-size: 13.5px; border-top: 1px solid var(--line); }
+  .story.green .s-why { border-top-color: var(--line-light); }
+  .story .s-why b { display: block; font-family: "JetBrains Mono", monospace; font-size: 10.5px; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 4px; }
+  .story .s-src { font-size: 11px; opacity: .65; margin-top: 10px; }
+  .story.cover { justify-content: space-between; }
+  .story.cover .big { font-weight: 900; font-size: 34px; line-height: 1.02; letter-spacing: -1px; }
+  .story.cover .ga { width: 44px; height: 44px; font-size: 16px; background: var(--cream); color: var(--green); }
+  .news-dots { display: flex; gap: 6px; justify-content: center; margin-top: 6px; }
+  .news-dots i { width: 7px; height: 7px; border-radius: 50%; background: var(--line); transition: background .2s, width .2s; }
+  .news-dots i.on { background: var(--green); width: 20px; border-radius: 4px; }
+  .news-note { font-size: 11px; color: var(--ink-faint); text-align: center; margin-top: 14px; }
+  @media (min-width: 820px) { .news-arrows { display: flex; } }
+
   /* Percorso */
   .path-sec { padding-top: 20px; padding-bottom: 90px; }
   .path-sec h2 { font-weight: 900; font-size: clamp(34px, 7vw, 60px); line-height: 1; letter-spacing: -1.5px; color: var(--green); margin-bottom: 14px; }
@@ -416,6 +445,25 @@
   </div>
 </section>
 
+<!-- NOTIZIE DEL GIORNO -->
+<section class="news-sec" id="notizie" hidden>
+  <div class="pad max">
+    <span class="kicker">Le notizie del giorno</span>
+    <div class="news-head">
+      <h2>Cosa è successo, spiegato semplice.</h2>
+      <div class="news-arrows">
+        <button type="button" id="newsPrev" aria-label="Notizia precedente">←</button>
+        <button type="button" id="newsNext" aria-label="Notizia successiva">→</button>
+      </div>
+    </div>
+  </div>
+  <div class="news-track" id="newsTrack"></div>
+  <div class="pad max">
+    <div class="news-dots" id="newsDots"></div>
+    <p class="news-note">Informazione, non consulenza: le notizie non sono indicazioni a comprare o vendere strumenti finanziari. Aggiornate ogni mattina.</p>
+  </div>
+</section>
+
 <!-- 3. TEST -->
 <section class="on-green quiz-wrap">
   <div class="pad max">
@@ -678,6 +726,32 @@
   var card = document.getElementById("card");
   card.addEventListener("click", function(e){ if (!e.target.closest("a")) card.classList.toggle("flipped"); });
   card.addEventListener("keydown", function(e){ if (e.key === "Enter" || e.key === " ") { e.preventDefault(); card.classList.toggle("flipped"); } });
+
+  // Notizie del giorno (notizie.json aggiornato ogni mattina dal motore del journal)
+  (function(){
+    var sec = document.getElementById("notizie"), track = document.getElementById("newsTrack"), dots = document.getElementById("newsDots");
+    fetch("notizie.json", { cache: "no-store" }).then(function(r){ return r.json(); }).then(function(d){
+      if (!d || !d.notizie || !d.notizie.length) return;
+      var html = '<article class="story green cover"><div class="s-kick">' + esc(d.data) + '</div><div class="big">Le notizie di oggi, in ' + d.notizie.length + ' schede.</div><p>Scorri →</p><span class="ga">GA</span></article>';
+      d.notizie.forEach(function(n, i){
+        html += '<article class="story' + (i % 2 ? ' green' : '') + '"><div class="s-kick">' + esc(n.cat) + ' · ' + (i + 1) + '/' + d.notizie.length + '</div><h3>' + esc(n.titolo) + '</h3><p>' + esc(n.testo) + '</p>' +
+          '<div class="s-why"><b>Perché ti riguarda</b>' + esc(n.perche) + '<div class="s-src">Fonte: ' + esc(n.fonte) + '</div></div></article>';
+      });
+      track.innerHTML = html;
+      var cards = track.querySelectorAll(".story");
+      dots.innerHTML = Array.prototype.map.call(cards, function(_, i){ return '<i' + (i ? '' : ' class="on"') + '></i>'; }).join("");
+      sec.hidden = false;
+      function current(){
+        var c = track.scrollLeft + track.clientWidth / 2, best = 0, dist = 1e9;
+        cards.forEach(function(el, i){ var m = el.offsetLeft + el.offsetWidth / 2, dd = Math.abs(m - c); if (dd < dist) { dist = dd; best = i; } });
+        return best;
+      }
+      track.addEventListener("scroll", function(){ var k = current(); dots.querySelectorAll("i").forEach(function(dt, i){ dt.classList.toggle("on", i === k); }); }, { passive: true });
+      function go(step){ var k = Math.max(0, Math.min(cards.length - 1, current() + step)); var el = cards[k]; track.scrollTo({ left: el.offsetLeft - (track.clientWidth - el.offsetWidth) / 2, behavior: "smooth" }); }
+      document.getElementById("newsPrev").addEventListener("click", function(){ go(-1); });
+      document.getElementById("newsNext").addEventListener("click", function(){ go(1); });
+    }).catch(function(){});
+  })();
 
   // Percorso: la linea si riempie e le tappe si accendono scorrendo
   (function(){

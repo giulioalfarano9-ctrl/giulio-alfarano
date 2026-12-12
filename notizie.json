@@ -1,0 +1,40 @@
+{
+  "data": "Ven 11 dic 2026",
+  "notizie": [
+    {
+      "cat": "Borse",
+      "titolo": "Wall Street, giornata pesante: scende quasi tutto",
+      "testo": "Giovedì il Dow Jones ha perso il 3,1%, l'S&P 500 il 2,9% e il Nasdaq il 3%. Quasi il 95% delle aziende dell'S&P 500 ha chiuso in calo e l'indice è ora poco meno del 10% sotto il suo record.",
+      "perche": "Quando scende quasi tutto insieme, il calo si vede anche nei fondi e nei piani di accumulo più diffusi. Momenti così sono il motivo per cui conta avere un piano pensato su anni, non su giorni.",
+      "fonte": "Associated Press"
+    },
+    {
+      "cat": "Geopolitica",
+      "titolo": "Israele cambia governo, il petrolio scende sotto 85 dollari",
+      "testo": "Il Parlamento israeliano ha votato il nuovo governo guidato da Gadi Eisenkot e la Camera Usa ha approvato una mozione per fermare la guerra con l'Iran. Il Brent è sceso sotto 85 dollari, minimo da agosto; a Milano Eni e Tenaris hanno perso oltre il 4%.",
+      "perche": "Meno tensioni possono voler dire benzina e bollette più leggere, ma anche meno profitti per le grandi aziende dell'energia presenti in molti portafogli.",
+      "fonte": "Reuters / ANSA"
+    },
+    {
+      "cat": "Aziende",
+      "titolo": "Adobe batte le stime ma prevede meno: il titolo cala",
+      "testo": "Il gruppo di Photoshop ha chiuso il trimestre sopra le attese, ma per il prossimo anno prevede ricavi tra 27,9 e 28,1 miliardi di dollari, sotto i 29 miliardi stimati dagli analisti. Le azioni hanno perso oltre il 6%.",
+      "perche": "Il mercato guarda più alle previsioni che ai risultati passati: un buon trimestre non basta se il futuro appare più incerto.",
+      "fonte": "CNBC"
+    },
+    {
+      "cat": "Aziende",
+      "titolo": "Costco vende di più, ma l'utile record ha un asterisco",
+      "testo": "Il colosso dei supermercati all'ingrosso ha incassato 75,8 miliardi di dollari nel trimestre. Togliendo uno sconto fiscale e i rimborsi sui dazi, però, l'utile per azione scende da 5,66 a 4,93 dollari, poco sotto le stime.",
+      "perche": "Gli americani continuano a spendere, ma anche i conti che sembrano brillanti vanno letti fino all'ultima riga.",
+      "fonte": "CNBC"
+    },
+    {
+      "cat": "Crypto",
+      "titolo": "Stablecoin, gli Usa fissano le regole per le banche",
+      "testo": "La FDIC, l'ente americano che garantisce i depositi, ha approvato le regole per le banche che emettono stablecoin, monete digitali agganciate al dollaro: copertura uno a uno e rimborso entro due giorni lavorativi.",
+      "perche": "Regole chiare possono rendere i pagamenti in moneta digitale più simili a un normale bonifico, ma le crypto restano strumenti molto rischiosi.",
+      "fonte": "The Block / Cointelegraph"
+    }
+  ]
+}
