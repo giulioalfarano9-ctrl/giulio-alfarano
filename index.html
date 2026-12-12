@@ -208,6 +208,22 @@
   .faq summary::after { content: "+"; position: absolute; right: 4px; top: 50%; transform: translateY(-50%); width: 30px; height: 30px; border-radius: 50%; background: var(--green); color: var(--cream); display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 20px; transition: transform .25s; }
   .faq details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
   .faq details p { color: var(--ink-soft); padding: 0 0 22px; max-width: 680px; }
+  .nl-sec { padding-top: 10px; }
+  .nl-box { background: var(--green); color: var(--cream); border-radius: 22px; padding: 34px 24px; display: grid; gap: 22px; }
+  @media (min-width: 820px) { .nl-box { grid-template-columns: 1.1fr 1fr; align-items: center; padding: 44px 40px; } }
+  .nl-box .kick { color: var(--cream); opacity: .8; }
+  .nl-box h2 { font-weight: 900; font-size: clamp(30px, 6vw, 48px); line-height: 1.02; letter-spacing: -1.2px; margin: 8px 0 12px; }
+  .nl-box .lead { opacity: .85; max-width: 440px; }
+  .nl-form { display: flex; flex-direction: column; gap: 12px; }
+  .nl-row { display: flex; gap: 10px; flex-wrap: wrap; }
+  .nl-row input[type=email] { flex: 1 1 220px; font: inherit; font-size: 16px; padding: 14px 16px; border-radius: 12px; border: 2px solid transparent; background: var(--cream); color: var(--ink); outline: none; }
+  .nl-row input[type=email]:focus { border-color: var(--beige); }
+  .nl-row button { flex: 0 0 auto; }
+  .nl-consent { display: flex; gap: 10px; align-items: flex-start; font-size: 13px; opacity: .9; line-height: 1.45; }
+  .nl-consent input { margin-top: 3px; width: 18px; height: 18px; accent-color: var(--beige); flex-shrink: 0; }
+  .nl-consent a { color: var(--cream); }
+  .nl-msg { font-size: 14px; font-weight: 700; min-height: 20px; }
+  .nl-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
   .q-summary { font-size: 14px; color: var(--ink-soft); background: var(--paper); border-radius: 12px; padding: 12px 14px; margin-bottom: 20px; }
   .q-summary b { color: var(--green); }
   .reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s ease, transform .8s ease; }
@@ -633,6 +649,26 @@
   </div>
 </section>
 
+<!-- NEWSLETTER -->
+<section class="nl-sec pad max" id="newsletter">
+  <div class="nl-box">
+    <div>
+      <div class="kick">Newsletter · gratuita</div>
+      <h2>Il punto della settimana, nella tua email.</h2>
+      <p class="lead">Una volta a settimana: i fatti dei mercati spiegati semplici. Niente spam, ti cancelli con un clic.</p>
+    </div>
+    <form class="nl-form" id="nlForm" novalidate>
+      <div class="nl-row">
+        <input type="email" name="EMAIL" id="nlEmail" placeholder="La tua email" autocomplete="email" required aria-label="La tua email">
+        <button type="submit" class="btn btn-cream" id="nlBtn">Iscriviti</button>
+      </div>
+      <div class="nl-hp" aria-hidden="true"><input type="text" name="email_address_check" tabindex="-1" autocomplete="off"></div>
+      <label class="nl-consent"><input type="checkbox" id="nlOk"> <span>Acconsento a ricevere la newsletter e ho letto l'<a href="privacy.html#newsletter">informativa privacy</a>.</span></label>
+      <div class="nl-msg" id="nlMsg" role="status"></div>
+    </form>
+  </div>
+</section>
+
 <!-- 6. BIGLIETTO DA VISITA -->
 <section class="card-sec pad max" id="contatti">
   <h2>Prendi il mio biglietto.</h2>
@@ -926,6 +962,27 @@
     document.getElementById("again").addEventListener("click", function(){ step = 0; answers = []; renderQ(); });
   }
   renderQ();
+
+  /* ---------- NEWSLETTER (Brevo) ---------- */
+  (function(){
+    var BREVO_URL = "https://8e0a5dd4.sibforms.com/serve/MUIFAHs1ZVJHN00rjtmVzjmTzUsxi0KR3jNH_HIV1RETJCu5yB-fFH9mUuw0MyF_dOsfDmCqZ20iPyNJQCZpBEFeh7n5tskkUVQ_xaGFkvYuXuU9nkLhoeX60S3t527LHMAE5kOr5nPqLS_lWbgJLokmLtbKKhRvCevw5zAQjRVHx6NPAV0QbOamOgcSeujaCUe-yR0TgLvjQPnMyw";
+    var f = document.getElementById("nlForm"); if (!f) return;
+    var msg = document.getElementById("nlMsg"), btn = document.getElementById("nlBtn");
+    f.addEventListener("submit", function(e){
+      e.preventDefault();
+      var email = document.getElementById("nlEmail").value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg.textContent = "Controlla l'indirizzo email."; return; }
+      if (!document.getElementById("nlOk").checked) { msg.textContent = "Spunta il consenso per iscriverti."; return; }
+      if (f.email_address_check.value) return;
+      var data = new FormData();
+      data.append("EMAIL", email); data.append("email_address_check", ""); data.append("locale", "it");
+      btn.disabled = true; msg.textContent = "Invio…";
+      fetch(BREVO_URL, { method: "POST", body: data, mode: "no-cors" })
+        .then(function(){ msg.textContent = "Fatto! Sei iscritto. Ci sentiamo nella tua email."; f.reset(); })
+        .catch(function(){ msg.textContent = "Qualcosa non ha funzionato. Riprova tra poco."; })
+        .finally(function(){ btn.disabled = false; });
+    });
+  })();
 </script>
 </body>
 </html>
