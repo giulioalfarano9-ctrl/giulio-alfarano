@@ -965,7 +965,7 @@
 
   /* ---------- NEWSLETTER (Brevo) ---------- */
   (function(){
-    var BREVO_URL = "https://8e0a5dd4.sibforms.com/serve/MUIFAHs1ZVJHN00rjtmVzjmTzUsxi0KR3jNH_HIV1RETJCu5yB-fFH9mUuw0MyF_dOsfDmCqZ20iPyNJQCZpBEFeh7n5tskkUVQ_xaGFkvYuXuU9nkLhoeX60S3t527LHMAE5kOr5nPqLS_lWbgJLokmLtbKKhRvCevw5zAQjRVHx6NPAV0QbOamOgcSeujaCUe-yR0TgLvjQPnMyw";
+    var BREVO_URL = "https://8e0a5dd4.sibforms.com/serve/MUIFAHs1ZVJHN00rjtmVzjmTzUsxi0KR3jNH_HIV1RETJCu5yB-fFH9mUuw0MyF_dOsfDmCqZ20iPyNJQCZpBEFeh7n5tskkUVQ_xaGFkvYuXuU9nkLhoeX60S3t527LHMAE5kOr5nPqLS_lWbgJLokmLtbKKhRvCevw5zAQjRVHx6NPAV0QbOamOgcSeujaCUe-yR0TgLvjQPnMyw==";
     var f = document.getElementById("nlForm"); if (!f) return;
     var msg = document.getElementById("nlMsg"), btn = document.getElementById("nlBtn");
     f.addEventListener("submit", function(e){
@@ -974,8 +974,8 @@
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg.textContent = "Controlla l'indirizzo email."; return; }
       if (!document.getElementById("nlOk").checked) { msg.textContent = "Spunta il consenso per iscriverti."; return; }
       if (f.email_address_check.value) return;
-      var data = new FormData();
-      data.append("EMAIL", email); data.append("email_address_check", ""); data.append("locale", "it");
+      var data = new URLSearchParams();
+      data.append("EMAIL", email); data.append("email_address_check", ""); data.append("locale", "it"); data.append("html_type", "simple");
       btn.disabled = true; msg.textContent = "Invio…";
       fetch(BREVO_URL, { method: "POST", body: data, mode: "no-cors" })
         .then(function(){
