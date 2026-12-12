@@ -653,14 +653,14 @@
 <section class="nl-sec pad max" id="newsletter">
   <div class="nl-box">
     <div>
-      <div class="kick">Newsletter · gratuita</div>
-      <h2>Il punto della settimana, nella tua email.</h2>
-      <p class="lead">Una volta a settimana: i fatti dei mercati spiegati semplici. Niente spam, ti cancelli con un clic.</p>
+      <div class="kick">Guida gratuita · PDF</div>
+      <h2>Le 7 regole per i tuoi primi risparmi.</h2>
+      <p class="lead">Un metodo semplice, con esempi e piccole prove da fare in 5 minuti. Lasciami la tua email: scarichi subito la guida e ricevi la newsletter settimanale con i fatti dei mercati spiegati semplici. Ti cancelli con un clic.</p>
     </div>
     <form class="nl-form" id="nlForm" novalidate>
       <div class="nl-row">
         <input type="email" name="EMAIL" id="nlEmail" placeholder="La tua email" autocomplete="email" required aria-label="La tua email">
-        <button type="submit" class="btn btn-cream" id="nlBtn">Iscriviti</button>
+        <button type="submit" class="btn btn-cream" id="nlBtn">Voglio la guida</button>
       </div>
       <div class="nl-hp" aria-hidden="true"><input type="text" name="email_address_check" tabindex="-1" autocomplete="off"></div>
       <label class="nl-consent"><input type="checkbox" id="nlOk"> <span>Acconsento a ricevere la newsletter e ho letto l'<a href="privacy.html#newsletter">informativa privacy</a>.</span></label>
@@ -978,7 +978,9 @@
       data.append("EMAIL", email); data.append("email_address_check", ""); data.append("locale", "it");
       btn.disabled = true; msg.textContent = "Invio…";
       fetch(BREVO_URL, { method: "POST", body: data, mode: "no-cors" })
-        .then(function(){ msg.textContent = "Fatto! Sei iscritto. Ci sentiamo nella tua email."; f.reset(); })
+        .then(function(){
+          msg.innerHTML = 'Fatto, sei iscritto! <a class="btn btn-cream" style="margin-top:10px" href="guida-7-regole-risparmi.pdf" download target="_blank" rel="noopener">Scarica la guida (PDF)</a>';
+          f.reset();        })
         .catch(function(){ msg.textContent = "Qualcosa non ha funzionato. Riprova tra poco."; })
         .finally(function(){ btn.disabled = false; });
     });
