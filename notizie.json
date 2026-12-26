@@ -1,7 +1,40 @@
-{"data": "Ven 25 dic 2026", "notizie": [
-{"cat": "Economia", "titolo": "Wall Street sale alla vigilia di Natale, i tassi Usa restano vicini al 5%", "testo": "Nella seduta ridotta del 24 dicembre l’S&P 500 ha guadagnato lo 0,71% a 7.430 punti e il Dow Jones lo 0,86% a 50.539, con tutti gli 11 settori in rialzo. Il rendimento dei titoli di Stato americani a 10 anni resta intorno al 5%. A dicembre la Federal Reserve ha portato i tassi al 4-4,25% e le sue proiezioni indicano altri due rialzi nel corso del 2027.", "perche": "Il livello dei tassi americani influenza il costo di mutui e finanziamenti anche fuori dagli Stati Uniti, e resta uno dei temi principali per i mercati nel 2027.", "fonte": "Federal Reserve / CNBC"},
-{"cat": "Materie prime", "titolo": "Petrolio stabile a 90,80 dollari dopo le parole di Trump sull’Iran", "testo": "Il 24 dicembre il Brent ha chiuso a 90,80 dollari al barile, poco sopra il giorno prima, dopo il calo del 3,5% di mercoledì. Il presidente Trump ha dichiarato che non c’è un piano immediato per nuove azioni militari contro l’Iran, mentre proseguono gli attacchi alle petroliere al largo dell’Oman. Da inizio anno il prezzo del greggio è salito di quasi il 50%.", "perche": "Il prezzo del petrolio incide su carburanti, bollette e inflazione, e quindi anche sulle decisioni delle banche centrali.", "fonte": "Reuters / RTÉ"},
-{"cat": "Borse", "titolo": "Piazza Affari verso un 2026 in rialzo di quasi il 14%", "testo": "Nell’ultima seduta prima di Natale il Ftse Mib è salito dell’1,1% a 51.174 punti, portando il rialzo da inizio anno al 13,9%. In Europa ha fatto meglio solo la Borsa di Stoccolma, mentre Londra segna +9,8% e Francoforte +7,4%. La Borsa di Milano riaprirà lunedì 28 dicembre.", "perche": "Il dato riassume l’andamento del principale indice italiano nell’anno; i risultati sono stati molto diversi tra i singoli settori e le singole società.", "fonte": "ANSA / Milano Finanza"},
-{"cat": "Economia", "titolo": "Legge di bilancio 2027: sì della Camera, ora tocca al Senato", "testo": "La Camera ha approvato la manovra da circa 26 miliardi con 210 voti favorevoli e 139 contrari. Il testo passa al Senato, che deve approvarlo in via definitiva entro il 31 dicembre per evitare l’esercizio provvisorio. Tra le misure c’è Quota 64: uscita anticipata con almeno 64 anni di età e 39 di contributi (38 per le donne) maturati entro il 2026.", "perche": "La legge di bilancio definisce misure fiscali e previdenziali che riguardano lavoratori, pensionati e imprese nel 2027.", "fonte": "Il Post / Il Sole 24 Ore"},
-{"cat": "Crypto", "titolo": "Bitcoin in calo del 46,9% nel 2026", "testo": "Secondo i dati CoinMarketCap, dal 1° gennaio al 24 dicembre il prezzo del bitcoin è passato da 88.732 a 47.095 dollari. Nello stesso periodo il valore complessivo del mercato delle criptovalute è sceso del 42,5%. Oggi, 25 dicembre, scadono opzioni sul bitcoin per un valore stimato tra 10 e 12 miliardi di dollari.", "perche": "Il dato mostra quanto le criptovalute possano essere volatili: si tratta di strumenti ad alto rischio, con oscillazioni di prezzo molto ampie.", "fonte": "CoinMarketCap / Crypto.news"}
-]}
+{
+ "data": "Sab 26 dic 2026",
+ "notizie": [
+  {
+   "cat": "Economia",
+   "titolo": "Fed, nel 2027 cambiano quattro dei dodici membri con diritto di voto",
+   "testo": "Con la rotazione annuale prevista dalle regole della Federal Reserve, dal 2027 i presidenti delle Fed di Dallas, Minneapolis, Cleveland e Philadelphia non voteranno più sui tassi. Entrano i presidenti di San Francisco, Richmond, Chicago e Atlanta, quest’ultimo ancora da nominare. I contratti futures sui tassi indicano un’alta probabilità di un rialzo a gennaio, al 4,25-4,50%.",
+   "perche": "Il comitato di politica monetaria decide il livello dei tassi americani, che influenza il costo del denaro anche fuori dagli Stati Uniti; i membri uscenti erano tra i più favorevoli ai rialzi.",
+   "fonte": "Federal Reserve / Bitcoin.com News"
+  },
+  {
+   "cat": "Materie prime",
+   "titolo": "Gas europeo in calo di circa il 30% dai massimi di ottobre",
+   "testo": "Sulla piazza di Amsterdam il prezzo del gas è sceso intorno a 66-67 euro al megawattora, dai quasi 100 euro di fine ottobre, per effetto del clima mite e di maggiori arrivi di gas liquefatto. Secondo il centro studi IEEFA, nel 2027 la bolletta annua tipo delle famiglie Ue potrebbe comunque salire a 1.324 euro, 221 euro in più.",
+   "perche": "I prezzi all’ingrosso si trasferiscono sulle bollette con ritardo: l’andamento degli stoccaggi e del meteo resta decisivo per i costi energetici di famiglie e imprese.",
+   "fonte": "Teleborsa / Euronews"
+  },
+  {
+   "cat": "Geopolitica",
+   "titolo": "Stati Uniti e Cina prorogano la tregua commerciale fino al 10 luglio 2027",
+   "testo": "Washington e Pechino hanno esteso di sei mesi la tregua sui dazi che sarebbe scaduta il 10 gennaio. L’intesa mantiene dazi più bassi e la sospensione dei limiti cinesi all’export di terre rare. I controlli americani sull’export di chip avanzati restano fuori dall’accordo.",
+   "perche": "La tregua riduce per ora il rischio di nuovi aumenti dei dazi tra le due maggiori economie, che avrebbero effetti su prezzi e catene di fornitura globali.",
+   "fonte": "Bloomberg / AP"
+  },
+  {
+   "cat": "Geopolitica",
+   "titolo": "Ucraina, nuovi attacchi su Kiev dopo la fine della tregua di Natale",
+   "testo": "Poco più di un’ora dopo la scadenza del cessate il fuoco di 48 ore mediato dagli Stati Uniti, il sindaco di Kiev ha segnalato un attacco missilistico sulla capitale. Russia e Ucraina si accusano a vicenda di violazioni. Sono previste altre due tregue: dal 31 dicembre al 2 gennaio e dal 6 all’8 gennaio.",
+   "perche": "L’andamento del conflitto incide sul quadro energetico e sulla spesa per la difesa in Europa.",
+   "fonte": "Reuters"
+  },
+  {
+   "cat": "Aziende",
+   "titolo": "The Italian Sea Group firma la cessione dell’azienda per 220 milioni",
+   "testo": "Il gruppo di yacht di lusso di Marina di Carrara ha firmato la cessione dell’intera azienda a una società veicolo di Sri Global, holding di Giulio Gallazzi e Bernardo Vacchi, per 220 milioni di euro. L’operazione rientra nella procedura di crisi seguita dal tribunale di Firenze e la chiusura è attesa entro 120 giorni.",
+   "perche": "È uno dei principali passaggi di proprietà nella nautica italiana del 2026 e definisce il futuro dei cantieri e dei dipendenti del gruppo.",
+   "fonte": "Il Sole 24 Ore / Milano Finanza"
+  }
+ ]
+}
