@@ -3,38 +3,38 @@
   "notizie": [
     {
       "cat": "Geopolitica",
-      "titolo": "Chip verso la Cina: Trump non firma la legge, ma la lascia entrare in vigore",
-      "testo": "Il presidente Usa ha detto che non firmerà la legge che limita la vendita alla Cina dei chip più avanzati per l’intelligenza artificiale, approvata dal Congresso senza voti contrari, ma che non la bloccherà: entrerà quindi in vigore il 1° gennaio. Pochi giorni prima aveva dichiarato che l’avrebbe firmata. Nella notte i future sul Nasdaq 100 segnavano -0,7%.",
-      "perche": "La legge riguarda una parte rilevante del commercio tecnologico tra Stati Uniti e Cina e può avere effetti anche sulle aziende europee della filiera dei semiconduttori.",
-      "fonte": "Investing.com / Benzinga"
-    },
-    {
-      "cat": "Economia",
-      "titolo": "BCE, Schnabel: prolungare gli stimoli dopo il Covid è stato un errore",
-      "testo": "In un’intervista alla Frankfurter Allgemeine Zeitung, Isabel Schnabel, che lascia il Comitato esecutivo della BCE il 3 gennaio, ha detto che mantenere a lungo una politica molto espansiva dopo la pandemia è stato, col senno di poi, un errore. Ha indicato nell’intelligenza artificiale e nei conti pubblici i due principali rischi per la stabilità finanziaria. A novembre l’inflazione nell’area euro è stata stimata al 3,7% (Eurostat).",
-      "perche": "Le scelte della BCE sui tassi influenzano direttamente il costo di mutui, prestiti e il rendimento del risparmio delle famiglie.",
-      "fonte": "Teleborsa / Frankfurter Allgemeine Zeitung / Eurostat"
-    },
-    {
-      "cat": "Economia",
-      "titolo": "Legge di Bilancio, oggi in Aula al Senato: domani fiducia e voto finale",
-      "testo": "La manovra da circa 26 miliardi, già approvata dalla Camera il 22 dicembre, arriva oggi alle 15 nell’Aula del Senato; martedì 29 sono previsti la fiducia e il voto finale. Tra le misure: taglio dell’Irpef, Quota 64 per le pensioni, stop all’aumento dell’Ires per le banche e il condono edilizio. Eventuali modifiche obbligherebbero a un nuovo passaggio alla Camera prima del 31 dicembre.",
-      "perche": "La legge definisce tasse, pensioni e spesa pubblica per il 2027 e quindi incide sui conti di famiglie e imprese.",
-      "fonte": "Sky TG24 / DIRE"
+      "titolo": "Attacco degli Stati Uniti a Cuba, reazione contenuta dei mercati",
+      "testo": "Nella mattina del 28 dicembre gli Stati Uniti hanno colpito un’area del porto dell’Avana che Washington descrive come un sito di droni e missili. Cuba ha parlato di violazione del diritto internazionale. Il petrolio è salito di circa un dollaro per poi tornare vicino ai livelli precedenti: a fine mattinata il Brent valeva 90,63 dollari al barile.",
+      "perche": "Le tensioni internazionali possono influire su energia, valute e Borse. Cuba non è un esportatore rilevante di petrolio e questo ha limitato l’effetto sui prezzi.",
+      "fonte": "Reuters / CBS News"
     },
     {
       "cat": "Aziende",
-      "titolo": "Mistral AI conferma un incidente di sicurezza avvenuto a novembre",
-      "testo": "La società francese di intelligenza artificiale ha comunicato che il 3 e 4 novembre terzi non autorizzati hanno avuto accesso ad alcuni ambienti cloud temporanei usati dai suoi prodotti Vibe. Secondo l’azienda l’incidente è stato contenuto in poche ore, le credenziali rubate sono state revocate e i clienti coinvolti sono stati avvisati direttamente, con un’email datata 24 dicembre.",
-      "perche": "La sicurezza informatica è un tema centrale per le aziende europee che adottano servizi di intelligenza artificiale e per la fiducia nel settore.",
-      "fonte": "Reuters"
+      "titolo": "Nexi, attacco informatico: coinvolti i dati di circa 42.000 transazioni",
+      "testo": "Nexi ha rilevato il 10 dicembre un accesso non autorizzato a uno dei suoi sistemi e il 25 dicembre ne ha comunicato le dimensioni. Sono stati sottratti dati di carte relativi a circa 42.000 transazioni e, in un numero limitato di casi, anche il codice di sicurezza. La società afferma che quei dati da soli non bastano per i pagamenti che richiedono la conferma tramite app o biometria.",
+      "perche": "La notizia interessa chi usa carte di pagamento. Nexi raccomanda di controllare regolarmente i movimenti, segnalare addebiti sconosciuti e non comunicare mai codici o password.",
+      "fonte": "Data Manager / Milano Finanza"
     },
     {
-      "cat": "Crypto",
-      "titolo": "Bitcoin torna sotto i 49.000 dollari dopo il breve rialzo di Natale",
-      "testo": "Dopo aver superato brevemente i 50.000 dollari il giorno di Natale, il bitcoin è sceso nella notte intorno ai 48.600 dollari. Rispetto alla chiusura del 2025, intorno agli 87.500 dollari, il calo è di circa il 44%. Oggi riaprono negli Stati Uniti i fondi quotati sul bitcoin per le ultime sedute dell’anno.",
-      "perche": "L’andamento del 2026 ricorda quanto le criptovalute possano essere volatili e quanto sia importante conoscerne i rischi.",
-      "fonte": "Cointelegraph"
+      "cat": "Materie prime",
+      "titolo": "Oro e argento chiudono il 2026 in forte calo",
+      "testo": "L’argento vale circa 41,7 dollari l’oncia, circa il 40% in meno da inizio anno, dopo il massimo di oltre 121 dollari di gennaio. L’oro è intorno a 3.600 dollari, in calo di circa il 16%. Tra le cause indicate ci sono i tassi di interesse elevati e il dollaro forte.",
+      "perche": "Anche i beni considerati «rifugio» possono avere oscillazioni ampie. Conoscerne la variabilità aiuta a valutarne i rischi.",
+      "fonte": "Trading Economics"
+    },
+    {
+      "cat": "Economia",
+      "titolo": "Lo yen si indebolisce nonostante il rialzo dei tassi in Giappone",
+      "testo": "Il cambio ha raggiunto quasi 163 yen per dollaro, il livello più debole da fine luglio. Il 18 dicembre la Banca del Giappone aveva portato i tassi all’1,5%. Nella sintesi della riunione pubblicata oggi emerge la preoccupazione per l’effetto della moneta debole sui prezzi.",
+      "perche": "I cambi incidono sul costo dei viaggi, sui prezzi dei prodotti importati e sulla concorrenza tra imprese di Paesi diversi.",
+      "fonte": "FXStreet / Bank of Japan"
+    },
+    {
+      "cat": "Aziende",
+      "titolo": "Prysmian acquista le attività in fibra ottica dell’olandese Tkh",
+      "testo": "Prysmian ha firmato un accordo da 225 milioni di euro, interamente in contanti, per rilevare le attività nella fibra ottica del gruppo Tkh. Il ramo acquisito ha 462 dipendenti e ricavi attesi di 126 milioni nel 2026. La chiusura è prevista nel primo semestre 2027, dopo il via libera delle autorità.",
+      "perche": "La domanda di fibra ottica è legata allo sviluppo delle reti e dei data center usati anche per l’intelligenza artificiale, un settore in cui operano diverse aziende europee.",
+      "fonte": "Milano Finanza"
     }
   ]
 }
