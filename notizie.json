@@ -1,40 +1,40 @@
 {
- "data": "Dom 27 dic 2026",
- "notizie": [
-  {
-   "cat": "Geopolitica",
-   "titolo": "Hormuz, l’Iran segnala nuove petroliere in fiamme; gli Usa smentiscono",
-   "testo": "La marina iraniana ha riferito che tre petroliere hanno preso fuoco dopo aver urtato mine a est dello Stretto di Hormuz, tratto da cui passa circa un quinto del petrolio scambiato nel mondo. Il segretario al Tesoro statunitense Scott Bessent ha definito false le affermazioni dei Guardiani della Rivoluzione.",
-   "perche": "Le tensioni nello Stretto incidono sul prezzo del petrolio e quindi su carburanti ed energia anche in Europa. Le versioni delle due parti restano contrastanti.",
-   "fonte": "Investing.com / The Defense Post"
-  },
-  {
-   "cat": "Economia",
-   "titolo": "Titoli di Stato Usa a 10 anni sopra il 5%: settimana di aste e verbali Fed",
-   "testo": "Il rendimento del titolo decennale statunitense ha chiuso la settimana al 5,03%. Tra lunedì e martedì il Tesoro Usa colloca 183 miliardi di dollari di titoli a 2, 5 e 7 anni, mentre mercoledì 30 dicembre la Federal Reserve pubblica i verbali della riunione di dicembre.",
-   "perche": "Il rendimento del decennale Usa è un riferimento per il costo del credito a livello internazionale, inclusi mutui e prestiti.",
-   "fonte": "CNBC"
-  },
-  {
-   "cat": "Borse",
-   "titolo": "Piazza Affari chiude prima di Natale con +6,1% in cinque sedute",
-   "testo": "Il 23 dicembre il FTSE MIB ha chiuso a 51.193 punti, in rialzo dell’1,1%, portando il guadagno delle ultime cinque sedute al 6,1% e quello da inizio anno al 13,9%. Il rialzo è stato favorito dal calo dei prezzi di petrolio e gas. Lo spread tra BTP e Bund è rimasto a 105 punti, con il rendimento del decennale italiano al 4,28%.",
-   "perche": "L’andamento mostra quanto i prezzi dell’energia influenzino i mercati europei. Piazza Affari riapre lunedì 28 dicembre.",
-   "fonte": "Il Sole 24 Ore (Radiocor)"
-  },
-  {
-   "cat": "Aziende",
-   "titolo": "Tribunale di Amsterdam sospende la vendita degli occhiali smart di Meta",
-   "testo": "Il tribunale distrettuale di Amsterdam ha ordinato a Meta di interrompere subito la vendita nei Paesi Bassi dei suoi occhiali con telecamera, ritenendo che permettano riprese nascoste. Dal 18 gennaio sono previste penali di 100.000 euro al giorno, fino a 10 milioni. Meta ha annunciato ricorso.",
-   "perche": "È una delle decisioni più restrittive in Europa su questi dispositivi e potrebbe influenzare l’applicazione delle regole sulla privacy in altri Paesi.",
-   "fonte": "Reuters"
-  },
-  {
-   "cat": "Crypto",
-   "titolo": "Coinbase conferma un attacco informatico avvenuto il giorno di Natale",
-   "testo": "Coinbase ha confermato che il 25 dicembre è stato sfruttato un errore nel sistema di elaborazione dei depositi per sottrarre fondi dell’azienda. Secondo analisti indipendenti della blockchain i prelievi sospetti ammontano a 80-86 milioni di dollari; la società non ha indicato una cifra e afferma che i fondi dei clienti non sono stati toccati.",
-   "perche": "L’episodio ricorda che, oltre all’andamento dei prezzi, nel settore delle criptovalute esistono rischi operativi e di sicurezza legati alle piattaforme.",
-   "fonte": "BleepingComputer / Cointelegraph"
-  }
- ]
+  "data": "Lun 28 dic 2026",
+  "notizie": [
+    {
+      "cat": "Geopolitica",
+      "titolo": "Chip verso la Cina: Trump non firma la legge, ma la lascia entrare in vigore",
+      "testo": "Il presidente Usa ha detto che non firmerà la legge che limita la vendita alla Cina dei chip più avanzati per l’intelligenza artificiale, approvata dal Congresso senza voti contrari, ma che non la bloccherà: entrerà quindi in vigore il 1° gennaio. Pochi giorni prima aveva dichiarato che l’avrebbe firmata. Nella notte i future sul Nasdaq 100 segnavano -0,7%.",
+      "perche": "La legge riguarda una parte rilevante del commercio tecnologico tra Stati Uniti e Cina e può avere effetti anche sulle aziende europee della filiera dei semiconduttori.",
+      "fonte": "Investing.com / Benzinga"
+    },
+    {
+      "cat": "Economia",
+      "titolo": "BCE, Schnabel: prolungare gli stimoli dopo il Covid è stato un errore",
+      "testo": "In un’intervista alla Frankfurter Allgemeine Zeitung, Isabel Schnabel, che lascia il Comitato esecutivo della BCE il 3 gennaio, ha detto che mantenere a lungo una politica molto espansiva dopo la pandemia è stato, col senno di poi, un errore. Ha indicato nell’intelligenza artificiale e nei conti pubblici i due principali rischi per la stabilità finanziaria. A novembre l’inflazione nell’area euro è stata stimata al 3,7% (Eurostat).",
+      "perche": "Le scelte della BCE sui tassi influenzano direttamente il costo di mutui, prestiti e il rendimento del risparmio delle famiglie.",
+      "fonte": "Teleborsa / Frankfurter Allgemeine Zeitung / Eurostat"
+    },
+    {
+      "cat": "Economia",
+      "titolo": "Legge di Bilancio, oggi in Aula al Senato: domani fiducia e voto finale",
+      "testo": "La manovra da circa 26 miliardi, già approvata dalla Camera il 22 dicembre, arriva oggi alle 15 nell’Aula del Senato; martedì 29 sono previsti la fiducia e il voto finale. Tra le misure: taglio dell’Irpef, Quota 64 per le pensioni, stop all’aumento dell’Ires per le banche e il condono edilizio. Eventuali modifiche obbligherebbero a un nuovo passaggio alla Camera prima del 31 dicembre.",
+      "perche": "La legge definisce tasse, pensioni e spesa pubblica per il 2027 e quindi incide sui conti di famiglie e imprese.",
+      "fonte": "Sky TG24 / DIRE"
+    },
+    {
+      "cat": "Aziende",
+      "titolo": "Mistral AI conferma un incidente di sicurezza avvenuto a novembre",
+      "testo": "La società francese di intelligenza artificiale ha comunicato che il 3 e 4 novembre terzi non autorizzati hanno avuto accesso ad alcuni ambienti cloud temporanei usati dai suoi prodotti Vibe. Secondo l’azienda l’incidente è stato contenuto in poche ore, le credenziali rubate sono state revocate e i clienti coinvolti sono stati avvisati direttamente, con un’email datata 24 dicembre.",
+      "perche": "La sicurezza informatica è un tema centrale per le aziende europee che adottano servizi di intelligenza artificiale e per la fiducia nel settore.",
+      "fonte": "Reuters"
+    },
+    {
+      "cat": "Crypto",
+      "titolo": "Bitcoin torna sotto i 49.000 dollari dopo il breve rialzo di Natale",
+      "testo": "Dopo aver superato brevemente i 50.000 dollari il giorno di Natale, il bitcoin è sceso nella notte intorno ai 48.600 dollari. Rispetto alla chiusura del 2025, intorno agli 87.500 dollari, il calo è di circa il 44%. Oggi riaprono negli Stati Uniti i fondi quotati sul bitcoin per le ultime sedute dell’anno.",
+      "perche": "L’andamento del 2026 ricorda quanto le criptovalute possano essere volatili e quanto sia importante conoscerne i rischi.",
+      "fonte": "Cointelegraph"
+    }
+  ]
 }
