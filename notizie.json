@@ -1,40 +1,7 @@
-{
-  "data": "Lun 28 dic 2026",
-  "notizie": [
-    {
-      "cat": "Geopolitica",
-      "titolo": "Attacco degli Stati Uniti a Cuba, reazione contenuta dei mercati",
-      "testo": "Nella mattina del 28 dicembre gli Stati Uniti hanno colpito un’area del porto dell’Avana che Washington descrive come un sito di droni e missili. Cuba ha parlato di violazione del diritto internazionale. Il petrolio è salito di circa un dollaro per poi tornare vicino ai livelli precedenti: a fine mattinata il Brent valeva 90,63 dollari al barile.",
-      "perche": "Le tensioni internazionali possono influire su energia, valute e Borse. Cuba non è un esportatore rilevante di petrolio e questo ha limitato l’effetto sui prezzi.",
-      "fonte": "Reuters / CBS News"
-    },
-    {
-      "cat": "Aziende",
-      "titolo": "Nexi, attacco informatico: coinvolti i dati di circa 42.000 transazioni",
-      "testo": "Nexi ha rilevato il 10 dicembre un accesso non autorizzato a uno dei suoi sistemi e il 25 dicembre ne ha comunicato le dimensioni. Sono stati sottratti dati di carte relativi a circa 42.000 transazioni e, in un numero limitato di casi, anche il codice di sicurezza. La società afferma che quei dati da soli non bastano per i pagamenti che richiedono la conferma tramite app o biometria.",
-      "perche": "La notizia interessa chi usa carte di pagamento. Nexi raccomanda di controllare regolarmente i movimenti, segnalare addebiti sconosciuti e non comunicare mai codici o password.",
-      "fonte": "Data Manager / Milano Finanza"
-    },
-    {
-      "cat": "Materie prime",
-      "titolo": "Oro e argento chiudono il 2026 in forte calo",
-      "testo": "L’argento vale circa 41,7 dollari l’oncia, circa il 40% in meno da inizio anno, dopo il massimo di oltre 121 dollari di gennaio. L’oro è intorno a 3.600 dollari, in calo di circa il 16%. Tra le cause indicate ci sono i tassi di interesse elevati e il dollaro forte.",
-      "perche": "Anche i beni considerati «rifugio» possono avere oscillazioni ampie. Conoscerne la variabilità aiuta a valutarne i rischi.",
-      "fonte": "Trading Economics"
-    },
-    {
-      "cat": "Economia",
-      "titolo": "Lo yen si indebolisce nonostante il rialzo dei tassi in Giappone",
-      "testo": "Il cambio ha raggiunto quasi 163 yen per dollaro, il livello più debole da fine luglio. Il 18 dicembre la Banca del Giappone aveva portato i tassi all’1,5%. Nella sintesi della riunione pubblicata oggi emerge la preoccupazione per l’effetto della moneta debole sui prezzi.",
-      "perche": "I cambi incidono sul costo dei viaggi, sui prezzi dei prodotti importati e sulla concorrenza tra imprese di Paesi diversi.",
-      "fonte": "FXStreet / Bank of Japan"
-    },
-    {
-      "cat": "Aziende",
-      "titolo": "Prysmian acquista le attività in fibra ottica dell’olandese Tkh",
-      "testo": "Prysmian ha firmato un accordo da 225 milioni di euro, interamente in contanti, per rilevare le attività nella fibra ottica del gruppo Tkh. Il ramo acquisito ha 462 dipendenti e ricavi attesi di 126 milioni nel 2026. La chiusura è prevista nel primo semestre 2027, dopo il via libera delle autorità.",
-      "perche": "La domanda di fibra ottica è legata allo sviluppo delle reti e dei data center usati anche per l’intelligenza artificiale, un settore in cui operano diverse aziende europee.",
-      "fonte": "Milano Finanza"
-    }
-  ]
-}
+{"data": "Mar 29 dic 2026", "notizie": [
+{"cat": "Geopolitica", "titolo": "Hormuz, Trump rivendica il controllo dello stretto mentre proseguono gli attacchi alle petroliere", "testo": "Il presidente Usa ha dichiarato che gli Stati Uniti hanno il «controllo totale» dello Stretto di Hormuz. Dalla giornata di domenica le autorità marittime britanniche hanno segnalato quattro attacchi che hanno coinvolto navi cisterna nell’area. L’Iran ha confermato di aver ricevuto una proposta di colloqui diretti, ma pone come condizione la fine del blocco navale e delle sanzioni.", "perche": "Dallo stretto passa una quota rilevante del petrolio mondiale: le tensioni nell’area incidono sui prezzi dell’energia. Nelle contrattazioni asiatiche di martedì il Brent è salito di circa l’1,2%, intorno agli 89 dollari al barile.", "fonte": "CNBC / Gulf News"},
+{"cat": "Materie prime", "titolo": "Soia, mais e grano in calo a Chicago dopo le tensioni commerciali Usa-Cina", "testo": "Lunedì i future sulla soia hanno perso circa il 2%, intorno a 12,5 dollari a staio, con ribassi anche per mais e grano. Il presidente Trump ha scritto che un ampio ordine cinese di prodotti agricoli americani sarebbe saltato a causa della nuova legge sulle esportazioni di chip. Pechino non ha confermato alcuna cancellazione.", "perche": "La Cina è il principale acquirente di soia americana: i rapporti commerciali tra i due Paesi influenzano i prezzi agricoli a livello internazionale.", "fonte": "Bloomberg / Reuters"},
+{"cat": "Economia", "titolo": "Il Tesoro indica l’inflazione come principale rischio per l’economia italiana", "testo": "Nel Programma trimestrale di emissione dei titoli di Stato per il primo trimestre 2027, il Dipartimento del Tesoro definisce l’inflazione «il principale fattore di rischio» per le prospettive a breve termine. Il documento segnala che i prezzi elevati dell’energia potrebbero ridurre il potere d’acquisto e i consumi delle famiglie. Secondo l’Istat, a novembre l’inflazione annua in Italia è stata del 5,4%.", "perche": "L’andamento dei prezzi incide direttamente sui bilanci familiari e sulle prospettive di crescita del Paese.", "fonte": "ANSA / Istat"},
+{"cat": "Crypto", "titolo": "Strategy sospende gli acquisti di bitcoin e riacquista azioni privilegiate", "testo": "Strategy, la società con le maggiori riserve aziendali di bitcoin, non ha acquistato bitcoin tra il 21 e il 27 dicembre, secondo un documento depositato presso l’autorità di vigilanza Usa. Nello stesso periodo ha raccolto 300 milioni di dollari vendendo nuove azioni e ne ha impiegati 242,6 milioni per riacquistare azioni privilegiate. Le sue riserve restano a 855.000 bitcoin.", "perche": "Le scelte dei grandi detentori aziendali sono seguite con attenzione perché possono influire sulla domanda di un mercato molto volatile.", "fonte": "The Block / Benzinga"},
+{"cat": "Borse", "titolo": "Wall Street chiude in lieve calo, l’S&P 500 resta in rialzo dell’8,4% nel 2026", "testo": "Lunedì l’S&P 500 ha chiuso in calo dello 0,2%, il Nasdaq dello 0,4% e il Dow Jones dello 0,1%, con pressioni sui titoli tecnologici. Da inizio anno l’S&P 500 guadagna circa l’8,4%, dopo un recupero concentrato nelle ultime due settimane. Mercoledì saranno pubblicati i verbali dell’ultima riunione della Federal Reserve.", "perche": "I verbali della banca centrale americana aiutano a capire come i suoi membri valutano inflazione e crescita, temi che influenzano i mercati finanziari.", "fonte": "AP / Yahoo Finance"}
+]}
