@@ -1,40 +1,7 @@
-{
-  "data": "Mer 30 dic 2026",
-  "notizie": [
-    {
-      "cat": "Aziende",
-      "titolo": "Google: copiato da un hacker il codice di due modelli Gemini",
-      "testo": "Alphabet ha comunicato all’autorità di Borsa Usa che il 24 e 25 dicembre un attaccante, sfruttando la credenziale di un dipendente, è entrato in un ambiente di prova e ha copiato il codice di due modelli Gemini 4. Google dice di aver bloccato l’accesso e di non aver trovato segni di accesso ai dati di clienti e utenti. Martedì il titolo ha perso fino all’1,4%.",
-      "perche": "È uno dei primi casi pubblici di furto di codice di modelli di intelligenza artificiale in una grande azienda, e riporta l’attenzione sulla sicurezza informatica nel settore.",
-      "fonte": "CNBC"
-    },
-    {
-      "cat": "Borse",
-      "titolo": "Asia in calo, i titoli tecnologici pesano in attesa dei verbali della Fed",
-      "testo": "Mercoledì mattina le Borse asiatiche sono scese, guidate dai titoli tecnologici, dopo una serie di attacchi informatici nel mondo. L’indice MSCI dell’Asia-Pacifico escluso il Giappone perdeva lo 0,55%, il Kospi coreano l’1,3%. In giornata sono attesi i verbali della riunione della Federal Reserve dell’8-9 dicembre.",
-      "perche": "I verbali della Fed possono chiarire come la banca centrale americana valuta i tassi per il 2027, un elemento che influenza mercati, mutui e cambi anche in Europa.",
-      "fonte": "Reuters"
-    },
-    {
-      "cat": "Aziende",
-      "titolo": "Micron in calo del 4,5%, settima seduta negativa di fila",
-      "testo": "Martedì le azioni di Micron, tra i principali produttori mondiali di memorie per computer e server, hanno chiuso in calo del 4,5%. La società di ricerca TrendForce prevede che i prezzi delle memorie DRAM salgano del 3-8% nel primo trimestre 2027, contro il 10-15% del trimestre in corso. Il Pentagono ha inoltre tolto la cinese CXMT dalla lista delle aziende legate all’esercito cinese.",
-      "perche": "L’andamento dei prezzi delle memorie è un indicatore della domanda legata all’intelligenza artificiale, uno dei temi che hanno guidato le Borse nel 2026.",
-      "fonte": "The Motley Fool"
-    },
-    {
-      "cat": "Borse",
-      "titolo": "Piazza Affari, il FTSE MIB chiude a 51.583 punti",
-      "testo": "Martedì la Borsa di Milano ha chiuso in lieve rialzo, al settimo aumento consecutivo, in una seduta dagli scambi ridotti di fine anno. Lo spread tra Btp e Bund tedesco è rimasto a 106 punti base, con il rendimento del Btp decennale al 4,35%.",
-      "perche": "Lo spread misura quanto l’Italia paga in più della Germania per finanziarsi: livelli stabili indicano un costo del debito pubblico senza scossoni in chiusura d’anno.",
-      "fonte": "Teleborsa / Borsa Italiana"
-    },
-    {
-      "cat": "Materie prime",
-      "titolo": "Oro sotto i 3.550 dollari, verso il calo annuo più ampio dal 2013",
-      "testo": "L’oro è sceso intorno ai 3.540-3.550 dollari l’oncia, il livello più basso da fine novembre, mentre il dollaro ha toccato il massimo del 2026. Da inizio anno il metallo perde circa il 17% e oltre il 35% dal record di gennaio di 5.594 dollari.",
-      "perche": "Il dollaro forte e i rendimenti dei titoli di Stato Usa sopra il 5% rendono meno conveniente detenere un bene che non paga interessi.",
-      "fonte": "FXStreet"
-    }
-  ]
-}
+{"data": "Gio 31 dic 2026", "notizie": [
+{"cat": "Economia", "titolo": "Fed: i verbali di dicembre indicano altri rialzi dei tassi nel 2027", "testo": "I verbali della riunione dell’8-9 dicembre della Federal Reserve mostrano che quasi tutti i partecipanti considerano i rischi di inflazione elevati e orientati al rialzo, e ritengono appropriati ulteriori aumenti dei tassi. A dicembre la Fed aveva portato i tassi al 4-4,25%; le proiezioni mediane indicano il 4,6% a fine 2027.", "perche": "Il livello dei tassi americani influisce sul costo del denaro a livello globale, compresi prestiti e titoli di Stato europei.", "fonte": "Federal Reserve / Bloomberg"},
+{"cat": "Geopolitica", "titolo": "Entrano in vigore le nuove restrizioni Usa sull’export di chip verso la Cina", "testo": "A inizio gennaio diventa legge un pacchetto di norme statunitensi che vieta l’export verso la Cina dei chip più avanzati per l’intelligenza artificiale e rafforza i controlli sui macchinari per produrli. Alcune disposizioni prevedono periodi di adeguamento fino a un anno. Secondo consiglieri del governo cinese citati da Bloomberg, Pechino valuta una prima risposta misurata.", "perche": "Le regole sul commercio di tecnologia tra Stati Uniti e Cina possono incidere sulle catene di fornitura globali, anche per le imprese europee del settore.", "fonte": "Bloomberg"},
+{"cat": "Aziende", "titolo": "Saipem si aggiudica un contratto offshore da circa 3 miliardi di dollari", "testo": "Saipem ha annunciato un contratto di ingegneria, approvvigionamento, costruzione e installazione in Africa subsahariana del valore di circa 3 miliardi di dollari. Un primo via libera consente di avviare attività fino a circa 600 milioni di dollari; il resto, con una durata stimata di cinque anni, dipende dalla decisione finale di investimento del cliente e dalle approvazioni governative.", "perche": "La notizia riguarda una delle principali società industriali italiane quotate e la domanda di infrastrutture energetiche in Africa.", "fonte": "Teleborsa"},
+{"cat": "Materie prime", "titolo": "Il Cile approva il nuovo impianto di BHP nella miniera di rame di Escondida", "testo": "Il 30 dicembre la commissione ambientale di Antofagasta ha approvato il progetto da 5,15 miliardi di dollari per un nuovo impianto di lavorazione a Escondida, la più grande miniera di rame al mondo. L’impianto sostituirà quello di Los Colorados, a fine vita, con una capacità di 220-260mila tonnellate di rame l’anno. La decisione finale di investimento è attesa tra il 2027 e il 2028.", "perche": "Il rame è una materia prima chiave per reti elettriche, veicoli elettrici e data center, e l’offerta futura dipende da progetti come questo.", "fonte": "BNamericas"},
+{"cat": "Borse", "titolo": "Wall Street in calo per la terza seduta consecutiva", "testo": "Mercoledì 30 dicembre il Dow Jones ha chiuso in calo dell’1% sotto quota 50.000, mentre S&P 500 e Nasdaq hanno perso lo 0,8%; circa l’86% dei titoli dell’S&P 500 ha chiuso in ribasso. Da inizio anno l’S&P 500 resta in rialzo di circa il 7%. A Milano il Ftse Mib ha chiuso l’ultima seduta del 2026 a +0,19%, a 51.683 punti.", "perche": "L’andamento di fine anno offre un quadro dei mercati in un contesto di tassi in aumento e di maggiore cautela sui titoli tecnologici.", "fonte": "AP / ANSA"}
+]}
