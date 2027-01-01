@@ -1,7 +1,40 @@
-{"data": "Gio 31 dic 2026", "notizie": [
-{"cat": "Economia", "titolo": "Fed: i verbali di dicembre indicano altri rialzi dei tassi nel 2027", "testo": "I verbali della riunione dell’8-9 dicembre della Federal Reserve mostrano che quasi tutti i partecipanti considerano i rischi di inflazione elevati e orientati al rialzo, e ritengono appropriati ulteriori aumenti dei tassi. A dicembre la Fed aveva portato i tassi al 4-4,25%; le proiezioni mediane indicano il 4,6% a fine 2027.", "perche": "Il livello dei tassi americani influisce sul costo del denaro a livello globale, compresi prestiti e titoli di Stato europei.", "fonte": "Federal Reserve / Bloomberg"},
-{"cat": "Geopolitica", "titolo": "Entrano in vigore le nuove restrizioni Usa sull’export di chip verso la Cina", "testo": "A inizio gennaio diventa legge un pacchetto di norme statunitensi che vieta l’export verso la Cina dei chip più avanzati per l’intelligenza artificiale e rafforza i controlli sui macchinari per produrli. Alcune disposizioni prevedono periodi di adeguamento fino a un anno. Secondo consiglieri del governo cinese citati da Bloomberg, Pechino valuta una prima risposta misurata.", "perche": "Le regole sul commercio di tecnologia tra Stati Uniti e Cina possono incidere sulle catene di fornitura globali, anche per le imprese europee del settore.", "fonte": "Bloomberg"},
-{"cat": "Aziende", "titolo": "Saipem si aggiudica un contratto offshore da circa 3 miliardi di dollari", "testo": "Saipem ha annunciato un contratto di ingegneria, approvvigionamento, costruzione e installazione in Africa subsahariana del valore di circa 3 miliardi di dollari. Un primo via libera consente di avviare attività fino a circa 600 milioni di dollari; il resto, con una durata stimata di cinque anni, dipende dalla decisione finale di investimento del cliente e dalle approvazioni governative.", "perche": "La notizia riguarda una delle principali società industriali italiane quotate e la domanda di infrastrutture energetiche in Africa.", "fonte": "Teleborsa"},
-{"cat": "Materie prime", "titolo": "Il Cile approva il nuovo impianto di BHP nella miniera di rame di Escondida", "testo": "Il 30 dicembre la commissione ambientale di Antofagasta ha approvato il progetto da 5,15 miliardi di dollari per un nuovo impianto di lavorazione a Escondida, la più grande miniera di rame al mondo. L’impianto sostituirà quello di Los Colorados, a fine vita, con una capacità di 220-260mila tonnellate di rame l’anno. La decisione finale di investimento è attesa tra il 2027 e il 2028.", "perche": "Il rame è una materia prima chiave per reti elettriche, veicoli elettrici e data center, e l’offerta futura dipende da progetti come questo.", "fonte": "BNamericas"},
-{"cat": "Borse", "titolo": "Wall Street in calo per la terza seduta consecutiva", "testo": "Mercoledì 30 dicembre il Dow Jones ha chiuso in calo dell’1% sotto quota 50.000, mentre S&P 500 e Nasdaq hanno perso lo 0,8%; circa l’86% dei titoli dell’S&P 500 ha chiuso in ribasso. Da inizio anno l’S&P 500 resta in rialzo di circa il 7%. A Milano il Ftse Mib ha chiuso l’ultima seduta del 2026 a +0,19%, a 51.683 punti.", "perche": "L’andamento di fine anno offre un quadro dei mercati in un contesto di tassi in aumento e di maggiore cautela sui titoli tecnologici.", "fonte": "AP / ANSA"}
-]}
+{
+ "data": "Ven 1 gen 2027",
+ "notizie": [
+  {
+   "cat": "Economia",
+   "titolo": "Legge di Bilancio 2027 in vigore: cambiano Irpef e pensioni",
+   "testo": "Dal 1° gennaio lo scaglione Irpef con aliquota al 33% si estende da 50.000 a 55.000 euro di reddito, interessando circa 3,2 milioni di contribuenti. Arriva in via sperimentale l’uscita a 64 anni con calcolo interamente contributivo e le pensioni vengono rivalutate del 3,2%, con i primi pagamenti dal 4 gennaio.",
+   "perche": "Le misure incidono già sulle buste paga e sui cedolini di gennaio. La rivalutazione piena del 3,2% si applica agli assegni fino a quattro volte il minimo, circa 2.447 euro lordi al mese.",
+   "fonte": "Il Sole 24 Ore"
+  },
+  {
+   "cat": "Borse",
+   "titolo": "Wall Street chiude il 2026 con i rialzi più contenuti dal 2022",
+   "testo": "L’S&P 500 ha terminato l’anno a +6,1%, il Nasdaq a +5,4% e il Dow Jones a +3%, dopo quattro sedute consecutive in calo nell’ultima settimana. Nel corso dell’anno le performance dei singoli titoli sono state molto diverse, con Moderna in forte rialzo e Nvidia in calo di circa il 28%.",
+   "perche": "Il dato mostra un anno positivo ma più volatile dei precedenti, segnato dai dubbi sugli investimenti nell’intelligenza artificiale e dal rialzo dei tassi.",
+   "fonte": "CNN / AP"
+  },
+  {
+   "cat": "Aziende",
+   "titolo": "Kering, l’amministratore delegato si scusa per frasi sui clienti di Gucci",
+   "testo": "Luca de Meo, amministratore delegato di Kering, si è scusato dopo la diffusione di un video interno in cui paragonava i clienti più facoltosi di Gucci a «mucche da mungere». Il titolo ha perso fino al 4% nella seduta, toccando i livelli più bassi dal 2016; la famiglia Pinault ha confermato la fiducia nel manager.",
+   "perche": "Nel settore del lusso la reputazione del marchio è un elemento centrale del valore di un’azienda, e l’episodio arriva durante il piano di rilancio di Gucci.",
+   "fonte": "Reuters"
+  },
+  {
+   "cat": "Crypto",
+   "titolo": "Cripto-attività: scade la raccolta dei dati fiscali prevista dalla direttiva DAC8",
+   "testo": "Entro il 1° gennaio 2027 le piattaforme crypto che operano nell’Unione europea devono raccogliere residenza fiscale e codice fiscale dei clienti iscritti prima del 2026. Per chi non fornisce i dati sono previsti solleciti e, dopo almeno 60 giorni, possibili limitazioni su alcune operazioni.",
+   "perche": "La direttiva estende alle cripto-attività lo scambio automatico di informazioni tra le autorità fiscali dei Paesi Ue. Conviene verificare nell’app della propria piattaforma eventuali richieste in sospeso.",
+   "fonte": "Cointelegraph"
+  },
+  {
+   "cat": "Economia",
+   "titolo": "Bollette luce: -7,6% nel primo trimestre per i clienti vulnerabili",
+   "testo": "Arera ha comunicato un calo del 7,6% della bolletta elettrica del primo trimestre 2027 per i circa 3 milioni di clienti vulnerabili in Maggior tutela, con un prezzo di riferimento di 40,12 centesimi al kWh tasse incluse. Su dodici mesi, tra aprile 2026 e marzo 2027, la spesa del cliente tipo è di 731,42 euro, il 23,8% in più rispetto al periodo precedente.",
+   "perche": "Il calo segue i forti aumenti del quarto trimestre 2026 e riguarda solo i clienti in Maggior tutela, non tutte le famiglie.",
+   "fonte": "Teleborsa / ARERA"
+  }
+ ]
+}
