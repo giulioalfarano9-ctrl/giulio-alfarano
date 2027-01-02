@@ -1,40 +1,40 @@
 {
- "data": "Ven 1 gen 2027",
+ "data": "Sab 2 gen 2027",
  "notizie": [
   {
-   "cat": "Economia",
-   "titolo": "Legge di Bilancio 2027 in vigore: cambiano Irpef e pensioni",
-   "testo": "Dal 1° gennaio lo scaglione Irpef con aliquota al 33% si estende da 50.000 a 55.000 euro di reddito, interessando circa 3,2 milioni di contribuenti. Arriva in via sperimentale l’uscita a 64 anni con calcolo interamente contributivo e le pensioni vengono rivalutate del 3,2%, con i primi pagamenti dal 4 gennaio.",
-   "perche": "Le misure incidono già sulle buste paga e sui cedolini di gennaio. La rivalutazione piena del 3,2% si applica agli assegni fino a quattro volte il minimo, circa 2.447 euro lordi al mese.",
-   "fonte": "Il Sole 24 Ore"
-  },
-  {
-   "cat": "Borse",
-   "titolo": "Wall Street chiude il 2026 con i rialzi più contenuti dal 2022",
-   "testo": "L’S&P 500 ha terminato l’anno a +6,1%, il Nasdaq a +5,4% e il Dow Jones a +3%, dopo quattro sedute consecutive in calo nell’ultima settimana. Nel corso dell’anno le performance dei singoli titoli sono state molto diverse, con Moderna in forte rialzo e Nvidia in calo di circa il 28%.",
-   "perche": "Il dato mostra un anno positivo ma più volatile dei precedenti, segnato dai dubbi sugli investimenti nell’intelligenza artificiale e dal rialzo dei tassi.",
-   "fonte": "CNN / AP"
-  },
-  {
-   "cat": "Aziende",
-   "titolo": "Kering, l’amministratore delegato si scusa per frasi sui clienti di Gucci",
-   "testo": "Luca de Meo, amministratore delegato di Kering, si è scusato dopo la diffusione di un video interno in cui paragonava i clienti più facoltosi di Gucci a «mucche da mungere». Il titolo ha perso fino al 4% nella seduta, toccando i livelli più bassi dal 2016; la famiglia Pinault ha confermato la fiducia nel manager.",
-   "perche": "Nel settore del lusso la reputazione del marchio è un elemento centrale del valore di un’azienda, e l’episodio arriva durante il piano di rilancio di Gucci.",
+   "cat": "Geopolitica",
+   "titolo": "Nuovi raid di Stati Uniti e Israele sull’Iran, petrolio in rialzo",
+   "testo": "Stati Uniti e Israele hanno lanciato una nuova serie di attacchi aerei sull’Iran, che ha annunciato una risposta. Nelle contrattazioni del fine settimana sulla piattaforma IG il petrolio Wti è salito di quasi l’8%, dopo che giovedì il Brent aveva chiuso a 90,33 dollari al barile (+7,1%).",
+   "perche": "I mercati petroliferi e le Borse riaprono all’inizio della settimana: l’andamento dei prezzi dipenderà soprattutto da eventuali conseguenze sulle infrastrutture energetiche e sui trasporti nella zona dello stretto di Hormuz.",
    "fonte": "Reuters"
   },
   {
+   "cat": "Borse",
+   "titolo": "Piazza Affari chiude il 2026 con il Ftse Mib a +14,8%",
+   "testo": "Secondo la sintesi annuale di Borsa Italiana, la capitalizzazione complessiva è salita a 1.181 miliardi di euro, pari al 51,7% del Pil. Nell’anno ci sono state 14 nuove quotazioni per oltre 215 milioni di euro e 34 offerte pubbliche di acquisto per circa 16,1 miliardi.",
+   "perche": "I dati descrivono un mercato cresciuto di valore, ma con una raccolta tramite nuove quotazioni molto più contenuta rispetto al valore delle offerte pubbliche di acquisto.",
+   "fonte": "Milano Finanza / Borsa Italiana"
+  },
+  {
+   "cat": "Aziende",
+   "titolo": "Kingdom Holding cede quote in 12 società internazionali per 2,07 miliardi di dollari",
+   "testo": "La società d’investimento del principe saudita Alwaleed bin Talal ha venduto tra il 18 novembre e il 28 dicembre parte delle partecipazioni in 12 aziende, tra cui Citigroup, Meta, Uber e Alibaba. La società sta inoltre valutando l’acquisto di una quota del 17% di Riyad Bank per circa 3,8 miliardi di dollari.",
+   "perche": "L’operazione rientra in una riorganizzazione del portafoglio orientata a investimenti in Arabia Saudita; le vendite non modificano l’utile netto della società.",
+   "fonte": "Bloomberg / The National"
+  },
+  {
    "cat": "Crypto",
-   "titolo": "Cripto-attività: scade la raccolta dei dati fiscali prevista dalla direttiva DAC8",
-   "testo": "Entro il 1° gennaio 2027 le piattaforme crypto che operano nell’Unione europea devono raccogliere residenza fiscale e codice fiscale dei clienti iscritti prima del 2026. Per chi non fornisce i dati sono previsti solleciti e, dopo almeno 60 giorni, possibili limitazioni su alcune operazioni.",
-   "perche": "La direttiva estende alle cripto-attività lo scambio automatico di informazioni tra le autorità fiscali dei Paesi Ue. Conviene verificare nell’app della propria piattaforma eventuali richieste in sospeso.",
+   "titolo": "Etf su bitcoin negli Usa: primo anno con deflussi netti",
+   "testo": "Nel 2026 gli Etf americani su bitcoin hanno registrato deflussi netti per circa 7,55 miliardi di dollari, il primo anno negativo dal lancio a gennaio 2024. Il patrimonio complessivo è sceso da circa 113 a 52,5 miliardi di dollari; novembre è stato il mese peggiore, con 6,2 miliardi di uscite.",
+   "perche": "Il calo del patrimonio riflette sia i riscatti sia la discesa del prezzo di bitcoin, che ha chiuso il 2026 in calo di oltre il 40%.",
    "fonte": "Cointelegraph"
   },
   {
-   "cat": "Economia",
-   "titolo": "Bollette luce: -7,6% nel primo trimestre per i clienti vulnerabili",
-   "testo": "Arera ha comunicato un calo del 7,6% della bolletta elettrica del primo trimestre 2027 per i circa 3 milioni di clienti vulnerabili in Maggior tutela, con un prezzo di riferimento di 40,12 centesimi al kWh tasse incluse. Su dodici mesi, tra aprile 2026 e marzo 2027, la spesa del cliente tipo è di 731,42 euro, il 23,8% in più rispetto al periodo precedente.",
-   "perche": "Il calo segue i forti aumenti del quarto trimestre 2026 e riguarda solo i clienti in Maggior tutela, non tutte le famiglie.",
-   "fonte": "Teleborsa / ARERA"
+   "cat": "Aziende",
+   "titolo": "Saipem, contratto offshore da circa 3 miliardi di dollari in Africa subsahariana",
+   "testo": "Saipem si è aggiudicata un contratto di ingegneria, approvvigionamento, costruzione e installazione offshore del valore di circa 3 miliardi di dollari, con durata stimata di circa cinque anni. Una prima autorizzazione consente di avviare attività fino a 600 milioni di dollari, mentre il resto dipende dalla decisione finale di investimento.",
+   "perche": "La commessa si aggiunge al portafoglio ordini del gruppo, che a fine settembre era pari a 30,7 miliardi di euro.",
+   "fonte": "Milano Finanza / Teleborsa"
   }
  ]
 }
